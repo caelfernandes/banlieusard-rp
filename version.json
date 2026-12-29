@@ -1,24 +1,24 @@
 {
- "Version": "0.30.0",
+ "Version": "0.31.0",
  "Nouveau": [
-  "Appels et FaceTime entre contacts, avec haut-parleur. Touche Y pour se présenter. Métier et nom au-dessus des têtes."
+  "Le launcher installe tous les mods tout seul avant d'ouvrir le jeu, sans compte mod.io. Jusqu'à 30 joueurs."
  ],
  "Launchers": {
   "joueur": {
    "Fichier": "BanlieusardRP-Joueur.exe",
-   "SHA256": "e2f712fd8a2c9959e6906565e5072113afdcfa81efd3c9da6c0ee1b06fbf9b91",
-   "Octets": 162582016,
+   "SHA256": "7b837e03f7683d15a1d5ff0673351dbfabfc6fb880fd15f7804639837b3b1ab7",
+   "Octets": 162629120,
    "Adresses": [
-    "https://raw.githubusercontent.com/caelfernandes/street-french-rp/main/v0.30.0.partie1",
-    "https://raw.githubusercontent.com/caelfernandes/street-french-rp/main/v0.30.0.partie2",
-    "https://raw.githubusercontent.com/caelfernandes/street-french-rp/main/v0.30.0.partie3",
-    "https://raw.githubusercontent.com/caelfernandes/street-french-rp/main/v0.30.0.partie4"
+    "https://raw.githubusercontent.com/caelfernandes/street-french-rp/main/v0.31.0.partie1",
+    "https://raw.githubusercontent.com/caelfernandes/street-french-rp/main/v0.31.0.partie2",
+    "https://raw.githubusercontent.com/caelfernandes/street-french-rp/main/v0.31.0.partie3",
+    "https://raw.githubusercontent.com/caelfernandes/street-french-rp/main/v0.31.0.partie4"
    ],
    "Morceaux": [
-    "v0.30.0.partie1",
-    "v0.30.0.partie2",
-    "v0.30.0.partie3",
-    "v0.30.0.partie4"
+    "v0.31.0.partie1",
+    "v0.31.0.partie2",
+    "v0.31.0.partie3",
+    "v0.31.0.partie4"
    ]
   }
  }
