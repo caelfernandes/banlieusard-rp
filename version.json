@@ -1,26 +1,28 @@
 {
- "Version": "0.19.0",
+ "Version": "0.20.0",
  "Nouveau": [
-  "Nouveau nom : Banlieusard RP",
-  "Nouveau logo et nouveau look du launcher",
-  "Nouvelles affiches dans la ville"
+  "Coma d'une minute : médecins et pompiers peuvent te réanimer",
+  "Fais-toi livrer un plat depuis le téléphone",
+  "Argent plus réaliste : 25 € la livraison",
+  "Mortiers à ramasser et à jeter à la poubelle",
+  "Arme de fonction rendue, arme achetée gardée dans le sac"
  ],
  "Launchers": {
   "joueur": {
    "Fichier": "BanlieusardRP-Joueur.exe",
-   "SHA256": "1248f8937d90beb226581012ea5ab2790921e0d2684ca50858f5dceeb628ecb1",
-   "Octets": 145789440,
+   "SHA256": "e2dc54739e6996a91d03eea93005b7c9a65739cad6ecb55ee5494e422bb655bc",
+   "Octets": 145815040,
    "Adresses": [
-    "https://raw.githubusercontent.com/caelfernandes/street-french-rp/main/v0.19.0.partie1",
-    "https://raw.githubusercontent.com/caelfernandes/street-french-rp/main/v0.19.0.partie2",
-    "https://raw.githubusercontent.com/caelfernandes/street-french-rp/main/v0.19.0.partie3",
-    "https://raw.githubusercontent.com/caelfernandes/street-french-rp/main/v0.19.0.partie4"
+    "https://raw.githubusercontent.com/caelfernandes/street-french-rp/main/v0.20.0.partie1",
+    "https://raw.githubusercontent.com/caelfernandes/street-french-rp/main/v0.20.0.partie2",
+    "https://raw.githubusercontent.com/caelfernandes/street-french-rp/main/v0.20.0.partie3",
+    "https://raw.githubusercontent.com/caelfernandes/street-french-rp/main/v0.20.0.partie4"
    ],
    "Morceaux": [
-    "v0.19.0.partie1",
-    "v0.19.0.partie2",
-    "v0.19.0.partie3",
-    "v0.19.0.partie4"
+    "v0.20.0.partie1",
+    "v0.20.0.partie2",
+    "v0.20.0.partie3",
+    "v0.20.0.partie4"
    ]
   }
  }
