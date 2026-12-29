@@ -1,24 +1,24 @@
 {
- "Version": "0.28.0",
+ "Version": "0.29.0",
  "Nouveau": [
-  "Au-dessus de la tête de chaque joueur : son métier et son nom, en petit."
+  "Métier et nom au-dessus des têtes, sans fond. Touche Y pour se présenter et entrer dans les contacts."
  ],
  "Launchers": {
   "joueur": {
    "Fichier": "BanlieusardRP-Joueur.exe",
-   "SHA256": "9240c17e98bb993781909d758cae0f90249a817598e2eff8697f1fcd6e31c70a",
-   "Octets": 162562048,
+   "SHA256": "d9a3f661a48ef5b5efdf7bef759595ec330eab07a6f89bf24889fc7770fe1866",
+   "Octets": 162567168,
    "Adresses": [
-    "https://raw.githubusercontent.com/caelfernandes/street-french-rp/main/v0.28.0.partie1",
-    "https://raw.githubusercontent.com/caelfernandes/street-french-rp/main/v0.28.0.partie2",
-    "https://raw.githubusercontent.com/caelfernandes/street-french-rp/main/v0.28.0.partie3",
-    "https://raw.githubusercontent.com/caelfernandes/street-french-rp/main/v0.28.0.partie4"
+    "https://raw.githubusercontent.com/caelfernandes/street-french-rp/main/v0.29.0.partie1",
+    "https://raw.githubusercontent.com/caelfernandes/street-french-rp/main/v0.29.0.partie2",
+    "https://raw.githubusercontent.com/caelfernandes/street-french-rp/main/v0.29.0.partie3",
+    "https://raw.githubusercontent.com/caelfernandes/street-french-rp/main/v0.29.0.partie4"
    ],
    "Morceaux": [
-    "v0.28.0.partie1",
-    "v0.28.0.partie2",
-    "v0.28.0.partie3",
-    "v0.28.0.partie4"
+    "v0.29.0.partie1",
+    "v0.29.0.partie2",
+    "v0.29.0.partie3",
+    "v0.29.0.partie4"
    ]
   }
  }
