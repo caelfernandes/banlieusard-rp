@@ -1,29 +1,28 @@
 {
- "Version": "0.21.0",
+ "Version": "0.23.0",
  "Nouveau": [
-  "JOUER ouvre la ville directement, et tu n'es plus renvoyé dans le vide quand un joueur part",
-  "Un réseau d'égouts relie les cités, le parking et le casino, avec plusieurs marchés noirs",
-  "Un rond-point autour de la fontaine",
-  "Les chichas sont visibles, avec un nouveau bar à chicha",
-  "Garagiste : tenue de travail et tablette de factures",
-  "Les voitures sont retirées en attendant l'ouverture de BANLIEUSARD CAR"
+  "BANLIEUSARD CAR ouvre : 19 voitures et 26 motos à acheter, assurance au choix",
+  "Police : un gestionnaire sort et range les véhicules, au parking du commissariat",
+  "Nouveaux visages en ville, garage déplacé aux Acacias, un seul marché noir",
+  "On voit le téléphone des autres, et le sac de braquage se range dans le sac à dos",
+  "Camion de pompier, perceuse et murs invisibles corrigés"
  ],
  "Launchers": {
   "joueur": {
    "Fichier": "BanlieusardRP-Joueur.exe",
-   "SHA256": "a74e5b909c4994a9ef267f12d68294b1fddd0f0e8e79ddba73c268f9695aac4d",
-   "Octets": 149010432,
+   "SHA256": "74520b548eca202e7d6e52e627e28611bc8aeb6646659ba7a705ccf63637f18c",
+   "Octets": 162522112,
    "Adresses": [
-    "https://raw.githubusercontent.com/caelfernandes/street-french-rp/main/v0.21.0.partie1",
-    "https://raw.githubusercontent.com/caelfernandes/street-french-rp/main/v0.21.0.partie2",
-    "https://raw.githubusercontent.com/caelfernandes/street-french-rp/main/v0.21.0.partie3",
-    "https://raw.githubusercontent.com/caelfernandes/street-french-rp/main/v0.21.0.partie4"
+    "https://raw.githubusercontent.com/caelfernandes/street-french-rp/main/v0.23.0.partie1",
+    "https://raw.githubusercontent.com/caelfernandes/street-french-rp/main/v0.23.0.partie2",
+    "https://raw.githubusercontent.com/caelfernandes/street-french-rp/main/v0.23.0.partie3",
+    "https://raw.githubusercontent.com/caelfernandes/street-french-rp/main/v0.23.0.partie4"
    ],
    "Morceaux": [
-    "v0.21.0.partie1",
-    "v0.21.0.partie2",
-    "v0.21.0.partie3",
-    "v0.21.0.partie4"
+    "v0.23.0.partie1",
+    "v0.23.0.partie2",
+    "v0.23.0.partie3",
+    "v0.23.0.partie4"
    ]
   }
  }
