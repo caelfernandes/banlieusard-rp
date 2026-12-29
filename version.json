@@ -1,24 +1,24 @@
 {
- "Version": "0.29.0",
+ "Version": "0.30.0",
  "Nouveau": [
-  "Métier et nom au-dessus des têtes, sans fond. Touche Y pour se présenter et entrer dans les contacts."
+  "Appels et FaceTime entre contacts, avec haut-parleur. Touche Y pour se présenter. Métier et nom au-dessus des têtes."
  ],
  "Launchers": {
   "joueur": {
    "Fichier": "BanlieusardRP-Joueur.exe",
-   "SHA256": "d9a3f661a48ef5b5efdf7bef759595ec330eab07a6f89bf24889fc7770fe1866",
-   "Octets": 162567168,
+   "SHA256": "e2f712fd8a2c9959e6906565e5072113afdcfa81efd3c9da6c0ee1b06fbf9b91",
+   "Octets": 162582016,
    "Adresses": [
-    "https://raw.githubusercontent.com/caelfernandes/street-french-rp/main/v0.29.0.partie1",
-    "https://raw.githubusercontent.com/caelfernandes/street-french-rp/main/v0.29.0.partie2",
-    "https://raw.githubusercontent.com/caelfernandes/street-french-rp/main/v0.29.0.partie3",
-    "https://raw.githubusercontent.com/caelfernandes/street-french-rp/main/v0.29.0.partie4"
+    "https://raw.githubusercontent.com/caelfernandes/street-french-rp/main/v0.30.0.partie1",
+    "https://raw.githubusercontent.com/caelfernandes/street-french-rp/main/v0.30.0.partie2",
+    "https://raw.githubusercontent.com/caelfernandes/street-french-rp/main/v0.30.0.partie3",
+    "https://raw.githubusercontent.com/caelfernandes/street-french-rp/main/v0.30.0.partie4"
    ],
    "Morceaux": [
-    "v0.29.0.partie1",
-    "v0.29.0.partie2",
-    "v0.29.0.partie3",
-    "v0.29.0.partie4"
+    "v0.30.0.partie1",
+    "v0.30.0.partie2",
+    "v0.30.0.partie3",
+    "v0.30.0.partie4"
    ]
   }
  }
