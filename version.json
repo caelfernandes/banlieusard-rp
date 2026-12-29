@@ -1,21 +1,22 @@
 {
- "Version": "0.16.0",
+ "Version": "0.17.0",
  "Nouveau": [
-  "Staff et joueurs toujours dans la même partie",
-  "Casino rempli, deux nouveaux métiers, distributeurs de billets",
-  "Passants, affiches, quête du chat, aire de jeux",
-  "Serflex, dégâts, urgences, sirène du couvre-feu",
-  "Téléphone, meubles et nourriture corrigés"
+  "Braquage de la banque : porte ronde, C4, perceuse",
+  "Livreur, éboueur, banquier et prêts",
+  "Cité des Acacias, parking souterrain, étage de la mairie",
+  "TakTak et appareil photo, chicha, s'allonger",
+  "Boutique de vêtements et égouts refaits"
  ],
  "Launchers": {
   "joueur": {
    "Fichier": "StreetFrenchRP-Joueur.exe",
-   "SHA256": "7973c330e0094241ce4ffd9f6faa48a5c069b4b8aefc569f5f7a134d3f16f5fc",
-   "Octets": 118233600,
+   "SHA256": "e1b3edd8e2652e39c0a5f368714398c1fb9db5f99cd483a6d8f96685cc8c8499",
+   "Octets": 143070208,
    "Adresses": [
-    "https://raw.githubusercontent.com/caelfernandes/street-french-rp/main/v0.16.0.partie1",
-    "https://raw.githubusercontent.com/caelfernandes/street-french-rp/main/v0.16.0.partie2",
-    "https://raw.githubusercontent.com/caelfernandes/street-french-rp/main/v0.16.0.partie3"
+    "https://raw.githubusercontent.com/caelfernandes/street-french-rp/main/v0.17.0.partie1",
+    "https://raw.githubusercontent.com/caelfernandes/street-french-rp/main/v0.17.0.partie2",
+    "https://raw.githubusercontent.com/caelfernandes/street-french-rp/main/v0.17.0.partie3",
+    "https://raw.githubusercontent.com/caelfernandes/street-french-rp/main/v0.17.0.partie4"
    ]
   }
  }
