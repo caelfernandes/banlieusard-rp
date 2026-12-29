@@ -1,28 +1,29 @@
 {
- "Version": "0.20.0",
+ "Version": "0.21.0",
  "Nouveau": [
-  "Coma d'une minute : médecins et pompiers peuvent te réanimer",
-  "Fais-toi livrer un plat depuis le téléphone",
-  "Argent plus réaliste : 25 € la livraison",
-  "Mortiers à ramasser et à jeter à la poubelle",
-  "Arme de fonction rendue, arme achetée gardée dans le sac"
+  "JOUER ouvre la ville directement, et tu n'es plus renvoyé dans le vide quand un joueur part",
+  "Un réseau d'égouts relie les cités, le parking et le casino, avec plusieurs marchés noirs",
+  "Un rond-point autour de la fontaine",
+  "Les chichas sont visibles, avec un nouveau bar à chicha",
+  "Garagiste : tenue de travail et tablette de factures",
+  "Les voitures sont retirées en attendant l'ouverture de BANLIEUSARD CAR"
  ],
  "Launchers": {
   "joueur": {
    "Fichier": "BanlieusardRP-Joueur.exe",
-   "SHA256": "e2dc54739e6996a91d03eea93005b7c9a65739cad6ecb55ee5494e422bb655bc",
-   "Octets": 145815040,
+   "SHA256": "a74e5b909c4994a9ef267f12d68294b1fddd0f0e8e79ddba73c268f9695aac4d",
+   "Octets": 149010432,
    "Adresses": [
-    "https://raw.githubusercontent.com/caelfernandes/street-french-rp/main/v0.20.0.partie1",
-    "https://raw.githubusercontent.com/caelfernandes/street-french-rp/main/v0.20.0.partie2",
-    "https://raw.githubusercontent.com/caelfernandes/street-french-rp/main/v0.20.0.partie3",
-    "https://raw.githubusercontent.com/caelfernandes/street-french-rp/main/v0.20.0.partie4"
+    "https://raw.githubusercontent.com/caelfernandes/street-french-rp/main/v0.21.0.partie1",
+    "https://raw.githubusercontent.com/caelfernandes/street-french-rp/main/v0.21.0.partie2",
+    "https://raw.githubusercontent.com/caelfernandes/street-french-rp/main/v0.21.0.partie3",
+    "https://raw.githubusercontent.com/caelfernandes/street-french-rp/main/v0.21.0.partie4"
    ],
    "Morceaux": [
-    "v0.20.0.partie1",
-    "v0.20.0.partie2",
-    "v0.20.0.partie3",
-    "v0.20.0.partie4"
+    "v0.21.0.partie1",
+    "v0.21.0.partie2",
+    "v0.21.0.partie3",
+    "v0.21.0.partie4"
    ]
   }
  }
