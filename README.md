@@ -1,4 +1,4 @@
-# Street French RP
+# Banlieusard RP
 
 Serveur RP français pour BONELAB (PC VR, Steam).
 
