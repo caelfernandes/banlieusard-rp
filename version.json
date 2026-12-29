@@ -1,0 +1,19 @@
+{
+ "Version": "0.15.1",
+ "Nouveau": [
+  "Casino, bijouterie et pompiers",
+  "Mises à jour en un clic"
+ ],
+ "Launchers": {
+  "joueur": {
+   "Fichier": "StreetFrenchRP-Joueur.exe",
+   "SHA256": "17639d85d0d4680fa5464010826dd660067e587aaeb616dbd23db8821e0f2161",
+   "Octets": 108973568,
+   "Adresses": [
+    "https://raw.githubusercontent.com/caelfernandes/street-french-rp/main/v0.15.1.partie1",
+    "https://raw.githubusercontent.com/caelfernandes/street-french-rp/main/v0.15.1.partie2",
+    "https://raw.githubusercontent.com/caelfernandes/street-french-rp/main/v0.15.1.partie3"
+   ]
+  }
+ }
+}
