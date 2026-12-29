@@ -1,22 +1,24 @@
 {
- "Version": "0.17.0",
+ "Version": "0.18.0",
  "Nouveau": [
-  "Braquage de la banque : porte ronde, C4, perceuse",
-  "Livreur, éboueur, banquier et prêts",
-  "Cité des Acacias, parking souterrain, étage de la mairie",
-  "TakTak et appareil photo, chicha, s'allonger",
-  "Boutique de vêtements et égouts refaits"
+  "Murs et sols invisibles corrigés dans la cité des Acacias",
+  "Véhicules : bécane, berline, voiture de police, camion de pompiers",
+  "Nouveau métier : garagiste",
+  "Bijouterie : 6 coups par vitrine, alarme entendue seulement à côté",
+  "Pompiers : la lance se branche sur un poteau rouge, et le feu brûle",
+  "Les objets se jettent, rebondissent et roulent",
+  "La vie baisse seulement le ventre vide ou sans boire"
  ],
  "Launchers": {
   "joueur": {
    "Fichier": "StreetFrenchRP-Joueur.exe",
-   "SHA256": "e1b3edd8e2652e39c0a5f368714398c1fb9db5f99cd483a6d8f96685cc8c8499",
-   "Octets": 143070208,
+   "SHA256": "27bc3869a617adb996402ff427cfe12e5fa7e4bb92f4d946d14492dd67075d65",
+   "Octets": 145734656,
    "Adresses": [
-    "https://raw.githubusercontent.com/caelfernandes/street-french-rp/main/v0.17.0.partie1",
-    "https://raw.githubusercontent.com/caelfernandes/street-french-rp/main/v0.17.0.partie2",
-    "https://raw.githubusercontent.com/caelfernandes/street-french-rp/main/v0.17.0.partie3",
-    "https://raw.githubusercontent.com/caelfernandes/street-french-rp/main/v0.17.0.partie4"
+    "https://raw.githubusercontent.com/caelfernandes/street-french-rp/main/v0.18.0.partie1",
+    "https://raw.githubusercontent.com/caelfernandes/street-french-rp/main/v0.18.0.partie2",
+    "https://raw.githubusercontent.com/caelfernandes/street-french-rp/main/v0.18.0.partie3",
+    "https://raw.githubusercontent.com/caelfernandes/street-french-rp/main/v0.18.0.partie4"
    ]
   }
  }
