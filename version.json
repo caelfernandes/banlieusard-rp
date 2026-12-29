@@ -1,28 +1,28 @@
 {
- "Version": "0.23.0",
+ "Version": "0.24.0",
  "Nouveau": [
-  "BANLIEUSARD CAR ouvre : 19 voitures et 26 motos à acheter, assurance au choix",
-  "Police : un gestionnaire sort et range les véhicules, au parking du commissariat",
-  "Nouveaux visages en ville, garage déplacé aux Acacias, un seul marché noir",
-  "On voit le téléphone des autres, et le sac de braquage se range dans le sac à dos",
-  "Camion de pompier, perceuse et murs invisibles corrigés"
+  "Un racheteur de marchandise volée dans chaque cité",
+  "Le sac de braquage posé par terre disparaît au bout de 5 minutes",
+  "Les femmes de la ville s'affichent, même sans le bon mod",
+  "Le jeu relance les mods tout seul s'ils s'arrêtent quand un joueur quitte",
+  "Le launcher prévient si un mod est en version Quest"
  ],
  "Launchers": {
   "joueur": {
    "Fichier": "BanlieusardRP-Joueur.exe",
-   "SHA256": "74520b548eca202e7d6e52e627e28611bc8aeb6646659ba7a705ccf63637f18c",
-   "Octets": 162522112,
+   "SHA256": "9afbee46be0f53a1e400b2bb83af8c40bc4ea7d96ca3c845a64716e2a1dc1fab",
+   "Octets": 162537472,
    "Adresses": [
-    "https://raw.githubusercontent.com/caelfernandes/street-french-rp/main/v0.23.0.partie1",
-    "https://raw.githubusercontent.com/caelfernandes/street-french-rp/main/v0.23.0.partie2",
-    "https://raw.githubusercontent.com/caelfernandes/street-french-rp/main/v0.23.0.partie3",
-    "https://raw.githubusercontent.com/caelfernandes/street-french-rp/main/v0.23.0.partie4"
+    "https://raw.githubusercontent.com/caelfernandes/street-french-rp/main/v0.24.0.partie1",
+    "https://raw.githubusercontent.com/caelfernandes/street-french-rp/main/v0.24.0.partie2",
+    "https://raw.githubusercontent.com/caelfernandes/street-french-rp/main/v0.24.0.partie3",
+    "https://raw.githubusercontent.com/caelfernandes/street-french-rp/main/v0.24.0.partie4"
    ],
    "Morceaux": [
-    "v0.23.0.partie1",
-    "v0.23.0.partie2",
-    "v0.23.0.partie3",
-    "v0.23.0.partie4"
+    "v0.24.0.partie1",
+    "v0.24.0.partie2",
+    "v0.24.0.partie3",
+    "v0.24.0.partie4"
    ]
   }
  }
