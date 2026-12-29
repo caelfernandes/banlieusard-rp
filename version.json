@@ -1,27 +1,24 @@
 {
- "Version": "0.26.0",
+ "Version": "0.27.0",
  "Nouveau": [
-  "Un vieux launcher ouvert par erreur laisse la place au plus récent",
-  "Les vieux launchers du PC peuvent partir à la corbeille en un clic",
-  "Skins, voitures et motos s'installent tout seuls depuis mod.io",
-  "Connecte-toi une fois à mod.io dans BONELAB, menu Mods"
+  "Des femmes dans la ville : trois visages pour les passantes, et des modèles détaillés derrière les comptoirs si le pack RE9 est installé."
  ],
  "Launchers": {
   "joueur": {
    "Fichier": "BanlieusardRP-Joueur.exe",
-   "SHA256": "9675d228e59062baca28718ec0de1e1e41b8e839a89f19fc0c73b8c4f6906068",
-   "Octets": 162559488,
+   "SHA256": "cf6e7f4fd48d60a3289c430e0352ef239665b7373f9298eecba8682fdb3c6ba4",
+   "Octets": 162558464,
    "Adresses": [
-    "https://raw.githubusercontent.com/caelfernandes/street-french-rp/main/v0.26.0.partie1",
-    "https://raw.githubusercontent.com/caelfernandes/street-french-rp/main/v0.26.0.partie2",
-    "https://raw.githubusercontent.com/caelfernandes/street-french-rp/main/v0.26.0.partie3",
-    "https://raw.githubusercontent.com/caelfernandes/street-french-rp/main/v0.26.0.partie4"
+    "https://raw.githubusercontent.com/caelfernandes/street-french-rp/main/v0.27.0.partie1",
+    "https://raw.githubusercontent.com/caelfernandes/street-french-rp/main/v0.27.0.partie2",
+    "https://raw.githubusercontent.com/caelfernandes/street-french-rp/main/v0.27.0.partie3",
+    "https://raw.githubusercontent.com/caelfernandes/street-french-rp/main/v0.27.0.partie4"
    ],
    "Morceaux": [
-    "v0.26.0.partie1",
-    "v0.26.0.partie2",
-    "v0.26.0.partie3",
-    "v0.26.0.partie4"
+    "v0.27.0.partie1",
+    "v0.27.0.partie2",
+    "v0.27.0.partie3",
+    "v0.27.0.partie4"
    ]
   }
  }
