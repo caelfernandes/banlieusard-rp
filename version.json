@@ -1,26 +1,26 @@
 {
- "Version": "0.32.0",
+ "Version": "0.33.0",
  "Nouveau": [
-  "Nouvelle ville : grandes avenues, cités, villas, égouts, trois parkings. Les anciens logements sont remboursés."
+  "Voitures plus réalistes, tenues de police visibles par tous, médecin à l'hôpital, grand écran et alarme dans les maisons, plus de trappes sur les routes"
  ],
  "Launchers": {
   "joueur": {
    "Fichier": "BanlieusardRP-Joueur.exe",
-   "SHA256": "fbff3945ce65d5a41c687117152ffba8bac0a087fd68666b8381bf9f28207621",
-   "Octets": 180089344,
+   "SHA256": "48e6a162f9d6bc4838e3ac9f4d4525888fc9bf20bd004446cc61a8adfd354177",
+   "Octets": 179991040,
    "Adresses": [
-    "https://raw.githubusercontent.com/caelfernandes/street-french-rp/main/v0.32.0.partie1",
-    "https://raw.githubusercontent.com/caelfernandes/street-french-rp/main/v0.32.0.partie2",
-    "https://raw.githubusercontent.com/caelfernandes/street-french-rp/main/v0.32.0.partie3",
-    "https://raw.githubusercontent.com/caelfernandes/street-french-rp/main/v0.32.0.partie4",
-    "https://raw.githubusercontent.com/caelfernandes/street-french-rp/main/v0.32.0.partie5"
+    "https://raw.githubusercontent.com/caelfernandes/street-french-rp/main/v0.33.0.partie1",
+    "https://raw.githubusercontent.com/caelfernandes/street-french-rp/main/v0.33.0.partie2",
+    "https://raw.githubusercontent.com/caelfernandes/street-french-rp/main/v0.33.0.partie3",
+    "https://raw.githubusercontent.com/caelfernandes/street-french-rp/main/v0.33.0.partie4",
+    "https://raw.githubusercontent.com/caelfernandes/street-french-rp/main/v0.33.0.partie5"
    ],
    "Morceaux": [
-    "v0.32.0.partie1",
-    "v0.32.0.partie2",
-    "v0.32.0.partie3",
-    "v0.32.0.partie4",
-    "v0.32.0.partie5"
+    "v0.33.0.partie1",
+    "v0.33.0.partie2",
+    "v0.33.0.partie3",
+    "v0.33.0.partie4",
+    "v0.33.0.partie5"
    ]
   }
  }
