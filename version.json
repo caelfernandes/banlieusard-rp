@@ -1,26 +1,26 @@
 {
- "Version": "0.34.0",
+ "Version": "0.34.1",
  "Nouveau": [
-  "L'ambulance : portes arrière, brancard qui coulisse, gyrophares et sirène. Médecins et pompiers peuvent transporter un blessé jusqu'à l'hôpital."
+  "Le téléphone des autres en direct : à côté de quelqu'un, tu vois ce qu'il fait sur son écran, même son FaceTime."
  ],
  "Launchers": {
   "joueur": {
    "Fichier": "BanlieusardRP-Joueur.exe",
-   "SHA256": "f1028e15fbfd5c42794d823328fb9cde94686a4d0f1864f451ef642a40ab2a89",
-   "Octets": 183658496,
+   "SHA256": "fc1d6cc29b6b4bd872a5c44c3abe68fec0374c392bfb0d7bdb6218784f984931",
+   "Octets": 183665152,
    "Adresses": [
-    "https://raw.githubusercontent.com/caelfernandes/street-french-rp/main/v0.34.0.partie1",
-    "https://raw.githubusercontent.com/caelfernandes/street-french-rp/main/v0.34.0.partie2",
-    "https://raw.githubusercontent.com/caelfernandes/street-french-rp/main/v0.34.0.partie3",
-    "https://raw.githubusercontent.com/caelfernandes/street-french-rp/main/v0.34.0.partie4",
-    "https://raw.githubusercontent.com/caelfernandes/street-french-rp/main/v0.34.0.partie5"
+    "https://raw.githubusercontent.com/caelfernandes/street-french-rp/main/v0.34.1.partie1",
+    "https://raw.githubusercontent.com/caelfernandes/street-french-rp/main/v0.34.1.partie2",
+    "https://raw.githubusercontent.com/caelfernandes/street-french-rp/main/v0.34.1.partie3",
+    "https://raw.githubusercontent.com/caelfernandes/street-french-rp/main/v0.34.1.partie4",
+    "https://raw.githubusercontent.com/caelfernandes/street-french-rp/main/v0.34.1.partie5"
    ],
    "Morceaux": [
-    "v0.34.0.partie1",
-    "v0.34.0.partie2",
-    "v0.34.0.partie3",
-    "v0.34.0.partie4",
-    "v0.34.0.partie5"
+    "v0.34.1.partie1",
+    "v0.34.1.partie2",
+    "v0.34.1.partie3",
+    "v0.34.1.partie4",
+    "v0.34.1.partie5"
    ]
   }
  }
