@@ -1,24 +1,26 @@
 {
- "Version": "0.31.0",
+ "Version": "0.32.0",
  "Nouveau": [
-  "Le launcher installe tous les mods tout seul avant d'ouvrir le jeu, sans compte mod.io. Jusqu'à 30 joueurs."
+  "Nouvelle ville : grandes avenues, cités, villas, égouts, trois parkings. Les anciens logements sont remboursés."
  ],
  "Launchers": {
   "joueur": {
    "Fichier": "BanlieusardRP-Joueur.exe",
-   "SHA256": "7b837e03f7683d15a1d5ff0673351dbfabfc6fb880fd15f7804639837b3b1ab7",
-   "Octets": 162629120,
+   "SHA256": "fbff3945ce65d5a41c687117152ffba8bac0a087fd68666b8381bf9f28207621",
+   "Octets": 180089344,
    "Adresses": [
-    "https://raw.githubusercontent.com/caelfernandes/street-french-rp/main/v0.31.0.partie1",
-    "https://raw.githubusercontent.com/caelfernandes/street-french-rp/main/v0.31.0.partie2",
-    "https://raw.githubusercontent.com/caelfernandes/street-french-rp/main/v0.31.0.partie3",
-    "https://raw.githubusercontent.com/caelfernandes/street-french-rp/main/v0.31.0.partie4"
+    "https://raw.githubusercontent.com/caelfernandes/street-french-rp/main/v0.32.0.partie1",
+    "https://raw.githubusercontent.com/caelfernandes/street-french-rp/main/v0.32.0.partie2",
+    "https://raw.githubusercontent.com/caelfernandes/street-french-rp/main/v0.32.0.partie3",
+    "https://raw.githubusercontent.com/caelfernandes/street-french-rp/main/v0.32.0.partie4",
+    "https://raw.githubusercontent.com/caelfernandes/street-french-rp/main/v0.32.0.partie5"
    ],
    "Morceaux": [
-    "v0.31.0.partie1",
-    "v0.31.0.partie2",
-    "v0.31.0.partie3",
-    "v0.31.0.partie4"
+    "v0.32.0.partie1",
+    "v0.32.0.partie2",
+    "v0.32.0.partie3",
+    "v0.32.0.partie4",
+    "v0.32.0.partie5"
    ]
   }
  }
