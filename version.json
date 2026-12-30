@@ -1,26 +1,26 @@
 {
- "Version": "0.34.1",
+ "Version": "0.35.0",
  "Nouveau": [
-  "Le téléphone des autres en direct : à côté de quelqu'un, tu vois ce qu'il fait sur son écran, même son FaceTime."
+  "18 objets refaits en 3D, une vraie prise en main avec les doigts autour, et le tuyau de la chicha que l'on tient vraiment."
  ],
  "Launchers": {
   "joueur": {
    "Fichier": "BanlieusardRP-Joueur.exe",
-   "SHA256": "fc1d6cc29b6b4bd872a5c44c3abe68fec0374c392bfb0d7bdb6218784f984931",
-   "Octets": 183665152,
+   "SHA256": "de2890e681e2e5b195064ad90053107733e5abdd681cee5675bd05ee80ccb96a",
+   "Octets": 193143296,
    "Adresses": [
-    "https://raw.githubusercontent.com/caelfernandes/street-french-rp/main/v0.34.1.partie1",
-    "https://raw.githubusercontent.com/caelfernandes/street-french-rp/main/v0.34.1.partie2",
-    "https://raw.githubusercontent.com/caelfernandes/street-french-rp/main/v0.34.1.partie3",
-    "https://raw.githubusercontent.com/caelfernandes/street-french-rp/main/v0.34.1.partie4",
-    "https://raw.githubusercontent.com/caelfernandes/street-french-rp/main/v0.34.1.partie5"
+    "https://raw.githubusercontent.com/caelfernandes/street-french-rp/main/v0.35.0.partie1",
+    "https://raw.githubusercontent.com/caelfernandes/street-french-rp/main/v0.35.0.partie2",
+    "https://raw.githubusercontent.com/caelfernandes/street-french-rp/main/v0.35.0.partie3",
+    "https://raw.githubusercontent.com/caelfernandes/street-french-rp/main/v0.35.0.partie4",
+    "https://raw.githubusercontent.com/caelfernandes/street-french-rp/main/v0.35.0.partie5"
    ],
    "Morceaux": [
-    "v0.34.1.partie1",
-    "v0.34.1.partie2",
-    "v0.34.1.partie3",
-    "v0.34.1.partie4",
-    "v0.34.1.partie5"
+    "v0.35.0.partie1",
+    "v0.35.0.partie2",
+    "v0.35.0.partie3",
+    "v0.35.0.partie4",
+    "v0.35.0.partie5"
    ]
   }
  }
